@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12 thì tiếng Anh trong 7 ngày</title>
+<style>
+:root{--bg:#EAF4FD;--card:#FFFFFF;--blue:#1F74C4;--ink:#15365C;--line:rgba(31,116,196,.22);--tint:rgba(31,116,196,.07)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6}
+.wrap{max-width:1000px;margin:0 auto;padding:32px 20px 64px}
+header{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;margin-bottom:24px}
+h1{margin:0;font-size:28px}
+.sub{margin:4px 0 0;font-size:15px}
+.en{color:var(--blue);font-style:italic;font-size:.93em}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-weight:700;white-space:nowrap}
+section{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 28px;margin-bottom:20px}
+h2{margin:0 0 6px;font-size:22px}
+h3{margin:0 0 8px;font-size:17px}
+p{margin:0 0 10px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.piece{border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--tint)}
+.num{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--blue);color:#fff;align-items:center;justify-content:center;font-weight:700;font-size:14px;margin-bottom:8px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-bottom:20px}
+.day{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 6px;cursor:pointer;text-align:center;line-height:1.3}
+.day b{display:block;font-size:15px}
+.day span{font-size:12.5px}
+.day.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.day.done b::after{content:" ✓"}
+.intro{display:grid;grid-template-columns:96px 1fr;gap:22px;align-items:center;margin-bottom:22px}
+.intro svg{width:96px;height:96px}
+.forms{display:grid;gap:10px;margin:8px 0 22px}
+.form{display:grid;grid-template-columns:110px 200px 1fr auto;gap:14px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.mk{font-weight:700}
+.fm{font-weight:700;color:var(--blue)}
+.exen{font-weight:700}
+.exvi{font-size:14.5px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:22px}
+.note{background:var(--tint);border-radius:14px;padding:14px 18px}
+.task{border-top:1px solid var(--line);padding-top:20px}
+.line{margin-bottom:16px}
+.line label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+input[type=text],textarea{font:inherit;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:12px;color:var(--ink);background:#fff}
+textarea{min-height:170px;resize:vertical}
+.fb{font-size:14.5px;margin-top:6px;min-height:1px}
+.btn{font:inherit;font-size:14.5px;font-weight:700;background:var(--blue);color:#fff;border:none;border-radius:12px;padding:9px 18px;cursor:pointer;white-space:nowrap}
+.btn.ghost{background:var(--card);color:var(--blue);border:1px solid var(--line)}
+.btn:focus-visible,.day:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.q{border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:12px}
+.q h4{margin:0 0 4px;font-size:14px;color:var(--blue)}
+.q .text{font-size:17px;margin-bottom:10px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opt{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:12px;padding:8px 14px;cursor:pointer;background:#fff;font-size:15px}
+.opt input{accent-color:var(--blue);margin:0}
+.opt.right{background:var(--blue);color:#fff;border-color:var(--blue)}
+.opt.wrong{border:1px dashed var(--ink)}
+.opt.locked{cursor:default}
+.qfb{margin-top:10px;font-size:14.5px;padding:10px 14px;border-radius:12px;background:var(--tint)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13.5px}
+.chip.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:14px 0}
+.report{min-height:200px;font-size:14px}
+.score{font-weight:700;color:var(--blue);margin:8px 0 14px}
+@media (max-width:780px){
+  .three,.two{grid-template-columns:1fr}
+  .days{grid-template-columns:repeat(4,1fr)}
+  .form{grid-template-columns:1fr;gap:2px}
+  .form .btn{justify-self:start;margin-top:6px}
+  .intro{grid-template-columns:64px 1fr;gap:14px}
+  .intro svg{width:64px;height:64px}
+  section{padding:20px 18px}
+  h1{font-size:24px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div>
+    <h1>12 thì tiếng Anh trong 7 ngày</h1>
+    <p class="sub">Không học thuộc công thức. Ghép 3 mảnh và nói về chính bạn.<br><span class="en">No formulas to memorize. Join 3 pieces and talk about your own life.</span></p>
+  </div>
+  <div class="pill" id="progress">Hoàn thành 0 / 7 ngày</div>
+</header>
+
+<section>
+  <h2>3 mảnh ghép tạo ra mọi thì</h2>
+  <p class="en">Three pieces build every tense.</p>
+  <div class="three">
+    <div class="piece"><span class="num">1</span><h3>Mốc · <span class="en">Time</span></h3><p>Quá khứ, hiện tại hay tương lai?</p><p class="en">Past, present or future?</p></div>
+    <div class="piece"><span class="num">2</span><h3>Khung · <span class="en">Frame</span></h3><p>4 hình ảnh: bức ảnh, đoạn video, dấu tích, đồng hồ bấm giờ.</p><p class="en">4 pictures: a photo, a video, a tick, a stopwatch.</p></div>
+    <div class="piece"><span class="num">3</span><h3>Người gác cổng · <span class="en">Gatekeeper</span></h3><p>Trợ động từ đầu tiên. Nó đổi theo mốc và lo phủ định, câu hỏi.</p><p class="en">The first helper verb. It changes with time and handles "not" and questions.</p></div>
+  </div>
+</section>
+
+<nav class="days" id="days" aria-label="Chọn ngày học"></nav>
+<section id="panel"></section>
+
+<section>
+  <h2>Gửi kết quả cho giáo viên</h2>
+  <p>Điền tên, bấm sao chép rồi dán vào Zalo hoặc email.<br><span class="en">Type your name, copy, then paste it into Zalo or email.</span></p>
+  <div class="line"><label for="name">Họ và tên học sinh · <span class="en">Student name</span></label>
+  <input type="text" id="name" placeholder="Ví dụ: Nguyễn Văn A" autocomplete="off"></div>
+  <div class="row"><button class="btn" id="copy" type="button">Sao chép kết quả</button><span id="status" role="status"></span></div>
+  <textarea class="report" id="report" readonly aria-label="Nội dung kết quả"></textarea>
+</section>
+
+</div>
+
+<script>
+/* ================= Lưu trữ ================= */
+const KEY = "tenses7d_v1";
+let S = {day:1, name:"", w:{}, wOk:{}, q5:{}, q6:{}, para:"", paraT:[]};
+try{ const raw = localStorage.getItem(KEY); if(raw) S = Object.assign(S, JSON.parse(raw)); }catch(e){}
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
+
+/* ================= Giọng đọc ================= */
+let activeBtn = null;
+function pickVoice(){
+  const en = (speechSynthesis.getVoices()||[]).filter(v => /^en[-_]US/i.test(v.lang));
+  return en.find(v => /Microsoft/i.test(v.name) && /Aria|Jenny|Guy|Natural|Online/i.test(v.name))
+      || en.find(v => /Microsoft/i.test(v.name)) || en[0] || null;
+}
+function resetBtn(b){ b.textContent = "▶ Nghe"; if(activeBtn === b) activeBtn = null; }
+function speak(text, b){
+  if(!("speechSynthesis" in window)){ b.textContent = "Không hỗ trợ"; return; }
+  if(activeBtn === b){ speechSynthesis.cancel(); resetBtn(b); return; }
+  if(activeBtn) resetBtn(activeBtn);
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "en-US"; u.rate = 0.9;
+  const v = pickVoice(); if(v) u.voice = v;
+  u.onend = u.onerror = () => resetBtn(b);
+  b.textContent = "■ Dừng"; activeBtn = b;
+  speechSynthesis.speak(u);
+}
+if("speechSynthesis" in window) speechSynthesis.getVoices();
+
+/* ================= Helpers ================= */
+function el(t, c, txt){ const e = document.createElement(t); if(c) e.className = c; if(txt != null) e.textContent = txt; return e; }
+function bi(vi, en, tag){ const p = el(tag||"p"); p.appendChild(document.createTextNode(vi)); p.appendChild(document.createElement("br")); p.appendChild(el("span","en",en)); return p; }
+function lbtn(text){ const b = el("button","btn ghost","▶ Nghe"); b.type = "button"; b.addEventListener("click", () => speak(text, b)); return b; }
+
+/* ================= Nhận diện thì ================= */
+const NAMES = {
+  ps:["Quá khứ đơn","Past simple"], prs:["Hiện tại đơn","Present simple"], fs:["Tương lai đơn","Future simple"],
+  pc:["Quá khứ tiếp diễn","Past continuous"], prc:["Hiện tại tiếp diễn","Present continuous"], fc:["Tương lai tiếp diễn","Future continuous"],
+  pp:["Quá khứ hoàn thành","Past perfect"], prp:["Hiện tại hoàn thành","Present perfect"], fp:["Tương lai hoàn thành","Future perfect"],
+  ppc:["Quá khứ hoàn thành tiếp diễn","Past perfect continuous"], prpc:["Hiện tại hoàn thành tiếp diễn","Present perfect continuous"], fpc:["Tương lai hoàn thành tiếp diễn","Future perfect continuous"]
+};
+const ORDER12 = ["ps","prs","fs","pc","prc","fc","pp","prp","fp","ppc","prpc","fpc"];
+function norm(s){
+  return " " + s.toLowerCase().replace(/[’‘]/g,"'")
+    .replace(/won't/g,"will not").replace(/can't/g,"can not").replace(/n't\b/g," not")
+    .replace(/'m\b/g," am").replace(/'re\b/g," are").replace(/'ve\b/g," have").replace(/'ll\b/g," will")
+    .replace(/'d\s+been/g," had been").replace(/'s\s+been/g," has been").replace(/'s\s+(?=[a-z]+ing\b)/g," is ")
+    .replace(/[^a-z\s]/g," ").replace(/\s+/g," ").trim() + " ";
+}
+const A = "(?: (?:not|never|already|just|ever|still|always|also|really|recently|usually|often))* ";
+const NI = "(?!(?:nothing|something|anything|everything|morning|evening|thing|things|king|ring|spring|wedding|building|meeting|ceiling)\\b)";
+const NV3 = "(?!(?:a|an|the|my|your|his|her|its|our|their|some|any|no|to|been|lunch|dinner|breakfast|fun|time|this|that|many|much|one|two|three|class|classes|homework)\\b)";
+const R = (p) => new RegExp("\\b" + p + "\\b");
+const PAT = [
+  ["fpc", R("will"+A+"have"+A+"been"+A+NI+"[a-z]+ing")],
+  ["ppc", R("had"+A+"been"+A+NI+"[a-z]+ing")],
+  ["prpc",R("(?:have|has)"+A+"been"+A+NI+"[a-z]+ing")],
+  ["fp",  R("will"+A+"have"+A+NV3+"[a-z]{2,}")],
+  ["pp",  R("had"+A+NV3+"[a-z]{2,}")],
+  ["prp", R("(?:have|has)"+A+NV3+"[a-z]{2,}")],
+  ["fc",  R("will"+A+"be"+A+NI+"[a-z]+ing")],
+  ["pc",  R("(?:was|were)"+A+NI+"[a-z]+ing")],
+  ["prc", R("(?:am|is|are)"+A+NI+"[a-z]+ing")],
+  ["fs",  R("will"+A+"[a-z]+")]
+];
+const IRR = new Set("went was were saw ate made got took came bought said met left wrote gave found told thought felt knew began drank drove ran sat slept spent taught won lost paid sent built broke chose flew forgot kept sold swam woke wore heard understood brought caught fell held did had became stood rode sang".split(" "));
+const NOT_ED = new Set("need needs feed speed seed bleed breed indeed proceed succeed exceed red bed shed wed".split(" "));
+function classify(s){
+  const t = norm(s);
+  for(const [k, re] of PAT) if(re.test(t)) return k;
+  const words = t.trim().split(" ");
+  if(/\b(?:am|is|are)\b/.test(t) && !/\bdid\b/.test(t)) return "prs";
+  if(words.some(w => IRR.has(w) || (/^[a-z]{2,}ed$/.test(w) && !NOT_ED.has(w)))) return "ps";
+  return "prs";
+}
+
+/* ================= Nội dung 4 khung ================= */
+const ICONS = {
+  photo:'<svg viewBox="0 0 96 96" aria-hidden="true"><rect x="10" y="18" width="76" height="60" rx="10" fill="#EAF4FD" stroke="#1F74C4" stroke-width="4"/><circle cx="66" cy="36" r="7" fill="#1F74C4"/><path d="M18 70 L40 44 L56 62 L64 54 L80 70 Z" fill="#1F74C4"/></svg>',
+  video:'<svg viewBox="0 0 96 96" aria-hidden="true"><rect x="10" y="16" width="76" height="54" rx="10" fill="#EAF4FD" stroke="#1F74C4" stroke-width="4"/><path d="M42 31 L60 43 L42 55 Z" fill="#1F74C4"/><rect x="10" y="78" width="76" height="6" rx="3" fill="#EAF4FD" stroke="#1F74C4" stroke-width="2"/><rect x="10" y="78" width="40" height="6" rx="3" fill="#1F74C4"/><circle cx="50" cy="81" r="6" fill="#15365C"/></svg>',
+  tick:'<svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="36" fill="#EAF4FD" stroke="#1F74C4" stroke-width="4"/><path d="M30 49 L43 62 L67 36" fill="none" stroke="#1F74C4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  watch:'<svg viewBox="0 0 96 96" aria-hidden="true"><rect x="40" y="8" width="16" height="10" rx="3" fill="#1F74C4"/><circle cx="48" cy="54" r="32" fill="#EAF4FD" stroke="#1F74C4" stroke-width="4"/><path d="M48 54 L48 32" stroke="#15365C" stroke-width="5" stroke-linecap="round"/><path d="M48 54 A22 22 0 0 1 70 54" fill="none" stroke="#1F74C4" stroke-width="5"/><circle cx="48" cy="54" r="4" fill="#15365C"/></svg>'
+};
+const FRAME_DAYS = [
+{n:1, icon:"photo", title:"Khung ĐƠN: bức ảnh", titleEn:"SIMPLE frame: a photo",
+ vi:"Chụp một bức ảnh về sự việc: một sự thật, một thói quen, hoặc một việc xảy ra trọn vẹn. Không quan tâm việc đang dở hay đã xong.",
+ en:"Take a snapshot: a fact, a habit, or a complete event. No focus on progress.",
+ forms:[
+  {mk:"Quá khứ",mkEn:"Past",f:"V2 / V-ed",ex:"I walked to school yesterday.",vi:"Hôm qua tôi đi bộ đến trường."},
+  {mk:"Hiện tại",mkEn:"Present",f:"V / V-s",ex:"I walk to school every day.",vi:"Ngày nào tôi cũng đi bộ đến trường."},
+  {mk:"Tương lai",mkEn:"Future",f:"will + V",ex:"I will walk to school tomorrow.",vi:"Ngày mai tôi sẽ đi bộ đến trường."}],
+ sig:"every day, usually, yesterday, last week, tomorrow, next year",
+ mis:{w:"She walk to school.",r:"She walks to school.",vi:"Ở hiện tại, he / she / it thì động từ thêm -s.",en:"In the present, add -s for he / she / it."},
+ prompts:[
+  {vi:"Hôm qua bạn đã làm gì?",en:"What did you do yesterday?",ph:"I watched a movie yesterday."},
+  {vi:"Mỗi sáng bạn thường làm gì?",en:"What do you usually do every morning?",ph:"I drink milk every morning."},
+  {vi:"Ngày mai bạn sẽ làm gì?",en:"What will you do tomorrow?",ph:"I will visit my grandma tomorrow."}],
+ expect:["ps","prs","fs"]},
+{n:2, icon:"video", title:"Khung TIẾP DIỄN: đoạn video", titleEn:"CONTINUOUS frame: a video",
+ vi:"Bấm dừng giữa một đoạn video: việc đang diễn ra, chưa xong. Dấu hiệu luôn là be + V-ing.",
+ en:"Pause in the middle of a video: the action is in progress. Always be + V-ing.",
+ forms:[
+  {mk:"Quá khứ",mkEn:"Past",f:"was / were + V-ing",ex:"At 8 PM yesterday, I was watching TV.",vi:"Lúc 8 giờ tối qua, tôi đang xem TV."},
+  {mk:"Hiện tại",mkEn:"Present",f:"am / is / are + V-ing",ex:"Right now, I am watching TV.",vi:"Ngay lúc này, tôi đang xem TV."},
+  {mk:"Tương lai",mkEn:"Future",f:"will be + V-ing",ex:"At 8 PM tomorrow, I will be watching TV.",vi:"Lúc 8 giờ tối mai, tôi sẽ đang xem TV."}],
+ sig:"now, right now, at the moment, at 8 PM yesterday, when..., this time tomorrow",
+ mis:{w:"I watching TV.",r:"I am watching TV.",vi:"Không được thiếu be trước V-ing.",en:"Never drop \"be\" before V-ing."},
+ prompts:[
+  {vi:"Lúc 8 giờ tối qua bạn đang làm gì?",en:"What were you doing at 8 PM yesterday?",ph:"I was doing my homework at 8 PM yesterday."},
+  {vi:"Ngay lúc này bạn đang làm gì?",en:"What are you doing right now?",ph:"I am learning English now."},
+  {vi:"Giờ này ngày mai bạn sẽ đang làm gì?",en:"What will you be doing this time tomorrow?",ph:"I will be playing football this time tomorrow."}],
+ expect:["pc","prc","fc"]},
+{n:3, icon:"tick", title:"Khung HOÀN THÀNH: dấu tích", titleEn:"PERFECT frame: a tick",
+ vi:"Đánh dấu ✓: việc đã xong trước một mốc, và kết quả vẫn còn ở mốc đó. Dấu hiệu luôn là have + V3.",
+ en:"Tick it off: done before a point, and the result still matters there. Always have + V3.",
+ forms:[
+  {mk:"Quá khứ",mkEn:"Past",f:"had + V3",ex:"I had eaten before the party started.",vi:"Tôi đã ăn xong trước khi bữa tiệc bắt đầu."},
+  {mk:"Hiện tại",mkEn:"Present",f:"have / has + V3",ex:"I have eaten, so I am not hungry.",vi:"Tôi ăn rồi, nên giờ không đói."},
+  {mk:"Tương lai",mkEn:"Future",f:"will have + V3",ex:"I will have eaten by 7 PM.",vi:"Trước 7 giờ tối, tôi sẽ ăn xong."}],
+ sig:"already, just, yet, ever, never, before, by the time, by 7 PM",
+ mis:{w:"I have ate.",r:"I have eaten.",vi:"Sau have / has / had luôn là V3 (cột 3), không phải V2.",en:"After have / has / had, use V3, not V2."},
+ prompts:[
+  {vi:"Trước khi đi ngủ tối qua, bạn đã làm xong việc gì?",en:"What had you finished before bed last night?",ph:"I had finished my homework before I went to bed."},
+  {vi:"Hôm nay bạn đã làm xong việc gì rồi?",en:"What have you done today?",ph:"I have cleaned my room today."},
+  {vi:"Đến cuối tuần này bạn sẽ làm xong việc gì?",en:"What will you have finished by this weekend?",ph:"I will have read this book by Sunday."}],
+ expect:["pp","prp","fp"]},
+{n:4, icon:"watch", title:"Khung HOÀN THÀNH TIẾP DIỄN: đồng hồ bấm giờ", titleEn:"PERFECT CONTINUOUS frame: a stopwatch",
+ vi:"Bấm đồng hồ: việc chạy liên tục đến một mốc, nhấn vào khoảng thời gian kéo dài. Dấu hiệu luôn là have been + V-ing.",
+ en:"Start a stopwatch: the action keeps going up to a point. Always have been + V-ing.",
+ forms:[
+  {mk:"Quá khứ",mkEn:"Past",f:"had been + V-ing",ex:"I had been studying for two hours when you called.",vi:"Tôi đã học liên tục hai tiếng thì bạn gọi."},
+  {mk:"Hiện tại",mkEn:"Present",f:"have / has been + V-ing",ex:"I have been studying for two hours.",vi:"Tôi đã học liên tục hai tiếng rồi."},
+  {mk:"Tương lai",mkEn:"Future",f:"will have been + V-ing",ex:"By 10 PM, I will have been studying for two hours.",vi:"Đến 10 giờ tối, tôi sẽ học được hai tiếng liên tục."}],
+ sig:"for two hours, since Monday, all day, how long",
+ mis:{w:"I have been study for an hour.",r:"I have been studying for an hour.",vi:"Sau been là V-ing, đừng quên đuôi -ing.",en:"After \"been\", use V-ing."},
+ prompts:[
+  {vi:"Hôm qua, trước bữa tối, bạn đã làm việc gì liên tục bao lâu?",en:"What had you been doing before dinner yesterday, and for how long?",ph:"I had been reading for an hour before dinner."},
+  {vi:"Bạn đã học tiếng Anh được bao lâu rồi?",en:"How long have you been learning English?",ph:"I have been learning English for three years."},
+  {vi:"Đến cuối năm, bạn sẽ đã làm một việc gì được bao lâu?",en:"By the end of the year, how long will you have been doing something?",ph:"By December, I will have been playing the piano for two years."}],
+ expect:["ppc","prpc","fpc"]}
+];
+
+/* ================= Bài tập mới (28 câu) ================= */
+const Q5 = [
+{q:"My grandmother ___ tea every afternoon.", o:["drinks","is drinking","has drunk","drank"], c:"drinks", vi:"Thói quen lặp lại → khung Đơn, hiện tại. Ngôi she nên thêm -s.", en:"A habit → present simple, add -s for she."},
+{q:"Look outside! It ___.", o:["is snowing","snows","has snowed","snowed"], c:"is snowing", vi:"\"Look!\": việc đang diễn ra lúc nói → hiện tại tiếp diễn.", en:"\"Look!\" means it is happening now → present continuous."},
+{q:"I ___ my homework, so I can play now.", o:["have finished","finish","am finishing","had finished"], c:"have finished", vi:"Xong rồi, kết quả còn ở hiện tại (được chơi) → hiện tại hoàn thành.", en:"Done, and the result is now → present perfect."},
+{q:"He looks tired because he ___ football all afternoon.", o:["has been playing","plays","is playing","will play"], c:"has been playing", vi:"Kéo dài suốt buổi chiều đến giờ, còn để lại dấu vết mệt → hiện tại hoàn thành tiếp diễn.", en:"It went on all afternoon up to now → present perfect continuous."},
+{q:"Yesterday, we ___ a movie at home.", o:["watched","watch","have watched","will watch"], c:"watched", vi:"Mốc \"yesterday\", việc trọn vẹn → quá khứ đơn.", en:"\"Yesterday\" + a complete event → past simple."},
+{q:"At 9 PM last night, I ___ a comic book.", o:["was reading","read","have read","am reading"], c:"was reading", vi:"Đang dở tại một điểm trong quá khứ (9 giờ tối qua) → quá khứ tiếp diễn.", en:"In progress at a past moment → past continuous."},
+{q:"When we got to the cinema, the film ___.", o:["had already started","has already started","already starts","will start"], c:"had already started", vi:"Xong trước một mốc quá khứ (lúc chúng tôi đến) → quá khứ hoàn thành.", en:"Finished before a past point → past perfect."},
+{q:"They were sweaty because they ___ for two hours.", o:["had been running","have been running","ran","are running"], c:"had been running", vi:"Chạy liên tục hai tiếng đến một mốc quá khứ → quá khứ hoàn thành tiếp diễn.", en:"Kept going up to a past point → past perfect continuous."},
+{q:"You studied hard. I'm sure you ___ the test.", o:["will pass","pass","are passing","have passed"], c:"will pass", vi:"Dự đoán một việc trong tương lai → tương lai đơn.", en:"A prediction about the future → future simple."},
+{q:"Don't call me at 10 AM tomorrow. I ___ my exam then.", o:["will be taking","will take","take","have taken"], c:"will be taking", vi:"Đang dở tại một điểm tương lai (10 giờ sáng mai) → tương lai tiếp diễn.", en:"In progress at a future moment → future continuous."},
+{q:"By the end of this year, I ___ 30 books.", o:["will have read","will read","have read","am reading"], c:"will have read", vi:"Xong trước một mốc tương lai (cuối năm) → tương lai hoàn thành.", en:"Finished before a future point → future perfect."},
+{q:"Next month, my dad ___ at this company for 20 years.", o:["will have been working","will be working","has been working","works"], c:"will have been working", vi:"Kéo dài liên tục đến một mốc tương lai → tương lai hoàn thành tiếp diễn.", en:"Keeps going up to a future point → future perfect continuous."},
+{q:"Every Sunday, my family ___ to the market together.", o:["goes","is going","has gone","went"], c:"goes", vi:"Thói quen mỗi Chủ nhật → hiện tại đơn.", en:"A weekly habit → present simple."},
+{q:"Shh! The baby ___.", o:["is sleeping","sleeps","has slept","slept"], c:"is sleeping", vi:"\"Shh!\": việc đang diễn ra ngay lúc này → hiện tại tiếp diễn.", en:"\"Shh!\" means right now → present continuous."},
+{q:"I ___ to Phú Quốc twice.", o:["have been","went","am going","had been"], c:"have been", vi:"Trải nghiệm tính đến bây giờ, không có mốc quá khứ cụ thể → hiện tại hoàn thành.", en:"Life experience up to now, no past time → present perfect."},
+{q:"My phone rang while I ___ a shower.", o:["was taking","took","have taken","am taking"], c:"was taking", vi:"Việc đang diễn ra thì bị việc khác cắt ngang → quá khứ tiếp diễn.", en:"An action in progress was interrupted → past continuous."},
+{q:"Mom ___ dinner before I came home, so the food was ready.", o:["had cooked","has cooked","cooks","will cook"], c:"had cooked", vi:"Nấu xong trước mốc quá khứ (lúc tôi về) → quá khứ hoàn thành.", en:"Finished before a past point → past perfect."},
+{q:"Call me tonight. I ___ dinner by 8 PM, so I'll be free.", o:["will have finished","will finish","finish","have finished"], c:"will have finished", vi:"\"by 8 PM\": xong trước mốc tương lai → tương lai hoàn thành.", en:"\"By 8 PM\" → finished before a future point → future perfect."},
+{q:"It ___ for three days, and the streets are flooded.", o:["has been raining","is raining","rained","will rain"], c:"has been raining", vi:"Mưa liên tục ba ngày đến giờ → hiện tại hoàn thành tiếp diễn.", en:"Three days of rain up to now → present perfect continuous."},
+{q:"This time tomorrow, we ___ on the beach in Nha Trang.", o:["will be lying","will lie","lie","have lain"], c:"will be lying", vi:"\"This time tomorrow\": đang dở tại một điểm tương lai → tương lai tiếp diễn.", en:"\"This time tomorrow\" → future continuous."}
+];
+const Q6 = [
+{q:"Phủ định: \"My brother plays the guitar.\" → My brother ___ play the guitar.", o:["doesn't","don't","isn't","hasn't"], c:"doesn't", vi:"Khung Đơn hiện tại không có người gác cổng → thuê does (vì brother là ngôi 3), động từ về nguyên thể.", en:"No helper in present simple → hire \"does\"; the verb goes back to base form."},
+{q:"Câu hỏi: \"You visited Huế last summer.\" → ___ you visit Huế last summer?", o:["Did","Do","Have","Were"], c:"Did", vi:"Quá khứ đơn → thuê did, visited trở về visit.", en:"Past simple → hire \"did\"; visited becomes visit."},
+{q:"Phủ định: \"They are watching TV.\" → They ___ watching TV.", o:["aren't","don't","haven't","weren't"], c:"aren't", vi:"Người gác cổng là are → thêm not ngay sau nó.", en:"The gatekeeper is \"are\" → add not after it."},
+{q:"Câu hỏi: \"She has met the new teacher.\" → ___ she met the new teacher?", o:["Has","Does","Did","Is"], c:"Has", vi:"Người gác cổng là has → đưa lên trước chủ ngữ.", en:"The gatekeeper is \"has\" → move it before the subject."},
+{q:"Phủ định: \"We will be traveling next week.\" → We ___ be traveling next week.", o:["won't","don't","aren't","haven't"], c:"won't", vi:"Người gác cổng đầu tiên là will → will not (won't).", en:"The first helper is \"will\" → will not (won't)."},
+{q:"Câu hỏi: \"He had eaten breakfast.\" → ___ he eaten breakfast?", o:["Had","Did","Has","Was"], c:"Had", vi:"Người gác cổng là had → đưa lên đầu câu.", en:"The gatekeeper is \"had\" → put it first."},
+{q:"Chọn câu hỏi đúng cho: \"Tom goes to school by bike.\"", o:["Does Tom go to school by bike?","Does Tom goes to school by bike?","Do Tom go to school by bike?","Is Tom go to school by bike?"], c:"Does Tom go to school by bike?", vi:"Đuôi -s chuyển sang does, nên động từ chính trở về go.", en:"The -s moves to \"does\", so the main verb is \"go\"."},
+{q:"Phủ định: \"I have been sleeping well.\" → I ___ been sleeping well.", o:["haven't","don't","am not","didn't"], c:"haven't", vi:"Cụm dài nhưng người gác cổng vẫn là have → have not (haven't).", en:"Long verb, but the gatekeeper is still \"have\" → haven't."}
+];
+
+/* ================= Điều hướng ngày ================= */
+const TABS = [["Ngày 1","Đơn"],["Ngày 2","Tiếp diễn"],["Ngày 3","Hoàn thành"],["Ngày 4","HT tiếp diễn"],["Ngày 5","Trộn 12 thì"],["Ngày 6","Phủ định, hỏi"],["Ngày 7","Nói trôi chảy"]];
+function isDone(d){
+  if(d <= 4) return (S.wOk[d]||[]).length === 3 && S.wOk[d].every(Boolean);
+  if(d === 5) return Object.keys(S.q5).length === Q5.length;
+  if(d === 6) return Object.keys(S.q6).length === Q6.length;
+  return (S.paraT||[]).length >= 6;
+}
+const daysNav = document.getElementById("days");
+function renderNav(){
+  daysNav.innerHTML = "";
+  TABS.forEach((t, i) => {
+    const d = i + 1, b = el("button","day");
+    b.type = "button";
+    if(d === S.day){ b.classList.add("on"); b.setAttribute("aria-current","true"); }
+    if(isDone(d)) b.classList.add("done");
+    b.appendChild(el("b",null,t[0])); b.appendChild(el("span",null,t[1]));
+    b.addEventListener("click", () => { S.day = d; save(); renderNav(); renderDay(); document.getElementById("panel").scrollIntoView({behavior:"smooth", block:"start"}); });
+    daysNav.appendChild(b);
+  });
+  const n = TABS.filter((_, i) => isDone(i+1)).length;
+  document.getElementById("progress").textContent = `Hoàn thành ${n} / 7 ngày`;
+  renderReport();
+}
+
+/* ================= Vẽ từng ngày ================= */
+const panel = document.getElementById("panel");
+function renderDay(){
+  panel.innerHTML = "";
+  const d = S.day;
+  if(d <= 4) return renderFrame(FRAME_DAYS[d-1]);
+  if(d === 5) return renderMix();
+  if(d === 6) return renderNeg();
+  renderSpeak();
+}
+
+function renderFrame(D){
+  const intro = el("div","intro");
+  const pic = el("div"); pic.innerHTML = ICONS[D.icon];
+  const txt = el("div");
+  txt.appendChild(el("h2",null,`Ngày ${D.n} · ${D.title}`));
+  txt.appendChild(el("p","en",D.titleEn));
+  txt.appendChild(bi(D.vi, D.en));
+  intro.appendChild(pic); intro.appendChild(txt);
+  panel.appendChild(intro);
+
+  panel.appendChild(bi("Một khung, ba mốc. Chỉ người gác cổng thay đổi.","One frame, three times. Only the gatekeeper changes.","h3"));
+  const forms = el("div","forms");
+  D.forms.forEach(f => {
+    const r = el("div","form");
+    const mk = el("div","mk"); mk.textContent = f.mk; mk.appendChild(document.createElement("br")); mk.appendChild(el("span","en",f.mkEn));
+    r.appendChild(mk);
+    r.appendChild(el("div","fm",f.f));
+    const ex = el("div"); ex.appendChild(el("div","exen",f.ex)); ex.appendChild(el("div","exvi",f.vi));
+    r.appendChild(ex);
+    r.appendChild(lbtn(f.ex));
+    forms.appendChild(r);
+  });
+  panel.appendChild(forms);
+
+  const two = el("div","two");
+  const n1 = el("div","note"); n1.appendChild(bi("Dấu hiệu thường gặp","Signal words","h3")); n1.appendChild(el("p",null,D.sig));
+  const n2 = el("div","note"); n2.appendChild(bi("Lỗi hay gặp","Common mistake","h3"));
+  n2.appendChild(el("p",null,`✗ ${D.mis.w}   →   ✓ ${D.mis.r}`));
+  n2.appendChild(bi(D.mis.vi, D.mis.en));
+  two.appendChild(n1); two.appendChild(n2);
+  panel.appendChild(two);
+
+  const task = el("div","task");
+  task.appendChild(bi("Luyện viết: 3 câu về chính bạn","Practice: write 3 sentences about yourself","h3"));
+  task.appendChild(bi("Viết câu tiếng Anh, sau đó đọc to. Máy kiểm tra khung và người gác cổng; giáo viên sẽ xem từ vựng.","Write in English, then read it aloud. The page checks the frame and the helper verb; your teacher checks the words."));
+  S.w[D.n] = S.w[D.n] || ["","",""];
+  const inputs = [], fbs = [];
+  D.prompts.forEach((p, i) => {
+    const line = el("div","line");
+    const id = `w${D.n}_${i}`;
+    const lab = el("label"); lab.htmlFor = id;
+    lab.appendChild(document.createTextNode(`${D.forms[i].mk}: ${p.vi} `)); lab.appendChild(el("span","en",p.en));
+    const inp = el("input"); inp.type = "text"; inp.id = id; inp.placeholder = "Ví dụ: " + p.ph; inp.value = S.w[D.n][i] || "";
+    inp.addEventListener("input", () => { S.w[D.n][i] = inp.value; save(); });
+    const fb = el("div","fb"); fb.setAttribute("role","status");
+    line.appendChild(lab); line.appendChild(inp); line.appendChild(fb);
+    task.appendChild(line); inputs.push(inp); fbs.push(fb);
+  });
+  const btn = el("button","btn","Kiểm tra 3 câu"); btn.type = "button";
+  btn.addEventListener("click", () => {
+    S.wOk[D.n] = inputs.map((inp, i) => {
+      const v = inp.value.trim(), want = D.expect[i];
+      if(v.split(/\s+/).filter(Boolean).length < 3){ fbs[i].textContent = "✗ Câu còn ngắn, hãy viết ít nhất 3 từ. · Write at least 3 words."; return false; }
+      const got = classify(v);
+      if(got === want){ fbs[i].textContent = `✓ Đúng khung: ${NAMES[want][0]}. · Correct: ${NAMES[want][1]}.`; return true; }
+      fbs[i].textContent = `✗ Máy đọc ra ${NAMES[got][0]}, cần ${NAMES[want][0]} (${D.forms[i].f}). · Found ${NAMES[got][1]}, need ${NAMES[want][1]}.`;
+      return false;
+    });
+    save(); renderNav();
+  });
+  task.appendChild(btn);
+  panel.appendChild(task);
+}
+
+function renderQuiz(list, store, host){
+  list.forEach((item, i) => {
+    const box = el("div","q");
+    box.appendChild(el("h4",null,`Câu ${i+1}`));
+    box.appendChild(el("div","text",item.q));
+    const opts = el("div","opts"); opts.setAttribute("role","radiogroup");
+    const fb = el("div","qfb"); fb.hidden = true;
+    const order = item.o.slice().sort((a, b) => ((a.length*7 + i) % 5) - ((b.length*7 + i) % 5));
+    order.forEach(txt => {
+      const lab = el("label","opt");
+      const inp = el("input"); inp.type = "radio"; inp.name = `q${host}_${i}`; inp.value = txt;
+      lab.appendChild(inp); lab.appendChild(document.createTextNode(txt));
+      inp.addEventListener("change", () => { if(store[i] != null) return; store[i] = txt; save(); lock(); renderNav(); score(); });
+      opts.appendChild(lab);
+    });
+    function lock(){
+      const chosen = store[i], ok = chosen === item.c;
+      opts.querySelectorAll("label").forEach(lab => {
+        const inp = lab.querySelector("input"); inp.disabled = true; lab.classList.add("locked");
+        if(inp.value === chosen) inp.checked = true;
+        if(inp.value === item.c) lab.classList.add("right"); else if(inp.value === chosen) lab.classList.add("wrong");
+      });
+      fb.hidden = false; fb.innerHTML = "";
+      fb.appendChild(el("strong",null, ok ? "✓ Chính xác. " : `✗ Chưa đúng. Đáp án: ${item.c}. `));
+      fb.appendChild(document.createTextNode(item.vi));
+      fb.appendChild(document.createElement("br"));
+      fb.appendChild(el("span","en",item.en));
+    }
+    box.appendChild(opts); box.appendChild(fb);
+    if(store[i] != null) lock();
+    panel.appendChild(box);
+  });
+  const sc = el("p","score"); panel.appendChild(sc);
+  function score(){
+    const done = Object.keys(store).length, right = list.filter((it, i) => store[i] === it.c).length;
+    sc.textContent = `Điểm: ${right} / ${list.length} (đã làm ${done}) · Score: ${right} / ${list.length}`;
+  }
+  score();
+}
+
+function renderMix(){
+  panel.appendChild(el("h2",null,"Ngày 5 · Trộn cả 12 thì"));
+  panel.appendChild(el("p","en","Day 5 · Mix all 12 tenses"));
+  const two = el("div","two");
+  const a = el("div","note"); a.appendChild(bi("Cách làm mỗi câu","How to do each one","h3"));
+  a.appendChild(bi("1. Tìm mốc: quá khứ, hiện tại hay tương lai?","1. Find the time: past, present or future?"));
+  a.appendChild(bi("2. Chọn khung: ảnh, video, dấu tích hay đồng hồ?","2. Pick the frame: photo, video, tick or stopwatch?"));
+  const b = el("div","note"); b.appendChild(bi("Nhắc nhanh 4 khung","Quick reminder","h3"));
+  b.appendChild(el("p",null,"Ảnh: V · Video: be + V-ing · Dấu tích: have + V3 · Đồng hồ: have been + V-ing"));
+  two.appendChild(a); two.appendChild(b); panel.appendChild(two);
+  renderQuiz(Q5, S.q5, 5);
+}
+
+function renderNeg(){
+  panel.appendChild(el("h2",null,"Ngày 6 · Phủ định và câu hỏi"));
+  panel.appendChild(el("p","en","Day 6 · Negatives and questions"));
+  const two = el("div","two");
+  const a = el("div","note"); a.appendChild(bi("Chỉ một quy tắc","Just one rule","h3"));
+  a.appendChild(bi("Tìm người gác cổng (trợ động từ đầu tiên). Phủ định: thêm not ngay sau nó. Câu hỏi: đưa nó lên trước chủ ngữ.","Find the gatekeeper (the first helper verb). Negative: add not after it. Question: move it before the subject."));
+  const b = el("div","note"); b.appendChild(bi("Khi không có người gác cổng","When there is no gatekeeper","h3"));
+  b.appendChild(bi("Khung Đơn ở hiện tại và quá khứ: thuê do / does / did. Động từ chính trở về nguyên thể.","Present and past simple: hire do / does / did. The main verb goes back to base form."));
+  two.appendChild(a); two.appendChild(b); panel.appendChild(two);
+  const forms = el("div","forms");
+  [["She is cooking.","She is not cooking.","Is she cooking?"],
+   ["They have finished.","They have not finished.","Have they finished?"],
+   ["He plays tennis.","He does not play tennis.","Does he play tennis?"],
+   ["We visited Huế.","We did not visit Huế.","Did we visit Huế?"]].forEach(r => {
+    const row = el("div","form");
+    row.appendChild(el("div","exen",r[0])); row.appendChild(el("div",null,r[1])); row.appendChild(el("div",null,r[2]));
+    row.appendChild(lbtn(r.join(" ")));
+    forms.appendChild(row);
+  });
+  panel.appendChild(forms);
+  renderQuiz(Q6, S.q6, 6);
+}
+
+function renderSpeak(){
+  panel.appendChild(el("h2",null,"Ngày 7 · Nói trôi chảy"));
+  panel.appendChild(el("p","en","Day 7 · Speak fluently"));
+  panel.appendChild(bi("Viết một đoạn ngắn về bạn (khoảng 8 đến 10 câu), dùng ít nhất 6 thì khác nhau. Sau đó đọc to 2 lần, lần sau không nhìn chữ.","Write a short paragraph about yourself (8 to 10 sentences) with at least 6 different tenses. Then read it aloud twice, the second time without looking."));
+  const sample = "My name is Lan. I work at a bank. Right now, I am writing this text. I have lived in Hanoi for ten years. I have been learning English since March. Last year, I visited Da Lat. I was walking around the lake when it started to rain. Before that trip, I had never seen a pine forest. Next week, I will start a new course. This time next Sunday, I will be studying in class. By June, I will have finished the course.";
+  const note = el("div","note"); note.appendChild(bi("Đoạn mẫu","Sample paragraph","h3")); note.appendChild(el("p",null,sample));
+  note.appendChild(lbtn(sample));
+  panel.appendChild(note);
+  const line = el("div","line"); line.style.marginTop = "20px";
+  const lab = el("label"); lab.htmlFor = "para"; lab.appendChild(document.createTextNode("Đoạn văn của bạn · ")); lab.appendChild(el("span","en","Your paragraph"));
+  const ta = el("textarea"); ta.id = "para"; ta.value = S.para || ""; ta.placeholder = "Mỗi câu kết thúc bằng dấu chấm.";
+  ta.addEventListener("input", () => { S.para = ta.value; save(); });
+  line.appendChild(lab); line.appendChild(ta); panel.appendChild(line);
+  const btn = el("button","btn","Kiểm tra đoạn văn"); btn.type = "button";
+  const chips = el("div","chips"), msg = el("p"); msg.setAttribute("role","status");
+  function show(){
+    chips.innerHTML = "";
+    ORDER12.forEach(k => { const c = el("span","chip",NAMES[k][0]); if((S.paraT||[]).includes(k)) c.classList.add("on"); chips.appendChild(c); });
+    const n = (S.paraT||[]).length;
+    msg.textContent = n >= 6 ? `✓ Bạn đã dùng ${n} thì. Hoàn thành ngày 7! · You used ${n} tenses. Day 7 done!`
+                             : `Bạn đã dùng ${n} / 6 thì cần có. · You used ${n} of 6 tenses.`;
+  }
+  btn.addEventListener("click", () => {
+    const set = new Set();
+    (ta.value || "").split(/[.!?\n]+/).forEach(s => { if(s.trim().split(/\s+/).length >= 2) set.add(classify(s)); });
+    S.paraT = ORDER12.filter(k => set.has(k)); save(); show(); renderNav();
+  });
+  panel.appendChild(btn); panel.appendChild(chips); panel.appendChild(msg);
+  show();
+}
+
+/* ================= Kết quả ================= */
+const nameEl = document.getElementById("name");
+nameEl.value = S.name || "";
+nameEl.addEventListener("input", () => { S.name = nameEl.value; save(); renderReport(); });
+function renderReport(){
+  const L = [];
+  L.push("KẾT QUẢ – 12 THÌ TIẾNG ANH TRONG 7 NGÀY");
+  L.push("Họ và tên: " + ((S.name||"").trim() || "(chưa ghi tên)"));
+  L.push("Thời gian: " + new Date().toLocaleString("vi-VN"));
+  L.push("Ngày đã hoàn thành: " + (TABS.map((t, i) => isDone(i+1) ? (i+1) : null).filter(Boolean).join(", ") || "chưa có"));
+  L.push("");
+  FRAME_DAYS.forEach(D => {
+    const w = S.w[D.n] || [], ok = S.wOk[D.n] || [];
+    if(!w.some(x => x && x.trim())) return;
+    L.push(`Ngày ${D.n} (${TABS[D.n-1][1]}):`);
+    w.forEach((s, i) => { if(s && s.trim()) L.push(`  ${ok[i] ? "✓" : "✗"} ${s.trim()}`); });
+  });
+  [[5, Q5, S.q5], [6, Q6, S.q6]].forEach(([d, list, store]) => {
+    const done = Object.keys(store).length; if(!done) return;
+    const right = list.filter((it, i) => store[i] === it.c).length;
+    L.push(`Ngày ${d}: ${right} / ${list.length} câu đúng (đã làm ${done})`);
+    list.forEach((it, i) => { if(store[i] != null && store[i] !== it.c) L.push(`  - Câu ${i+1}: chọn "${store[i]}", đáp án "${it.c}"`); });
+  });
+  if((S.para||"").trim()){
+    L.push(`Ngày 7: dùng ${(S.paraT||[]).length} thì (${(S.paraT||[]).map(k => NAMES[k][0]).join(", ")})`);
+    L.push("  " + S.para.trim().replace(/\s+/g," "));
+  }
+  document.getElementById("report").value = L.join("\n");
+}
+document.getElementById("copy").addEventListener("click", async () => {
+  renderReport();
+  const ta = document.getElementById("report"), st = document.getElementById("status");
+  try{ await navigator.clipboard.writeText(ta.value); st.textContent = "Đã sao chép."; }
+  catch(e){
+    ta.focus(); ta.select(); let ok = false; try{ ok = document.execCommand("copy"); }catch(_){}
+    st.textContent = ok ? "Đã sao chép." : "Hãy bôi đen nội dung bên dưới và nhấn Ctrl+C.";
+  }
+});
+
+renderNav(); renderDay();
+</script>
+</body>
+</html>

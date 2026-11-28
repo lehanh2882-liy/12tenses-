@@ -1,0 +1,6 @@
+{
+  "name": "12 Thì Tiếng Anh Dễ Hiểu",
+  "description": "Học bản chất 12 thì tiếng Anh trong 7 ngày với ví dụ đời thường cho học sinh, từ khóa tách riêng từng thì, bảng ghép thử tương tác và luyện phản xạ tự do.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
